@@ -1,0 +1,36 @@
+ body {
+	padding-left: 50px;
+	padding-right: 50px;
+
+	padding-top: 40px;
+	background-color: #f3d3ed;
+
+ }
+ ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+ul li {
+	float: right;
+	text-align: center;
+	padding: 14px 16px;
+	text-size-adjust: 50px;
+}
+
+.About {
+	text-align: center;
+	margin: 20px;
+}
+.About {
+	padding: 20px;
+}
+
+.Contact {
+	padding: 20px;
+
+}
+.fr {
+	paadding: 50px;
+}
